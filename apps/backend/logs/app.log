@@ -1,0 +1,101 @@
+{
+  message: 'Database initialized successfully',
+  level: 'info',
+  timestamp: '2026-05-09 10:08:58'
+}
+{
+  message: 'Database initialized successfully',
+  level: 'info',
+  timestamp: '2026-05-09 10:08:58'
+}
+{
+  message: 'Server running on port 3001',
+  level: 'info',
+  timestamp: '2026-05-09 10:08:58'
+}
+{
+  message: 'Health URL: http://localhost:3001/health',
+  level: 'info',
+  timestamp: '2026-05-09 10:08:58'
+}
+{
+  message: 'Database initialized successfully',
+  level: 'info',
+  timestamp: '2026-05-09 19:36:40'
+}
+{
+  message: 'Database initialized successfully',
+  level: 'info',
+  timestamp: '2026-05-09 19:36:40'
+}
+{
+  message: 'Server running on port 3001',
+  level: 'info',
+  timestamp: '2026-05-09 19:36:40'
+}
+{
+  message: 'Health URL: http://localhost:3001/health',
+  level: 'info',
+  timestamp: '2026-05-09 19:36:40'
+}
+{
+  ip: '::1',
+  userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36',
+  level: 'info',
+  message: 'GET /health',
+  timestamp: '2026-05-09 19:37:55'
+}
+{
+  ip: '::1',
+  userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36',
+  level: 'info',
+  message: 'GET /favicon.ico',
+  timestamp: '2026-05-09 19:37:55'
+}
+{
+  message: 'Database initialized successfully',
+  level: 'info',
+  timestamp: '2026-05-10 17:59:21'
+}
+{
+  message: 'Database initialized successfully',
+  level: 'info',
+  timestamp: '2026-05-10 17:59:21'
+}
+{
+  message: 'Server running on port 3001',
+  level: 'info',
+  timestamp: '2026-05-10 17:59:24'
+}
+{
+  message: 'Health URL: http://localhost:3001/health',
+  level: 'info',
+  timestamp: '2026-05-10 17:59:24'
+}
+{
+  ip: '::1',
+  userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36',
+  level: 'info',
+  message: 'GET /health',
+  timestamp: '2026-05-10 18:00:37'
+}
+{
+  message: 'Database initialized successfully',
+  level: 'info',
+  timestamp: '2026-05-10 18:04:19'
+}
+{
+  message: 'Database initialized successfully',
+  level: 'info',
+  timestamp: '2026-05-10 18:04:19'
+}
+{
+  message: 'Server running on port 3001',
+  level: 'info',
+  timestamp: '2026-05-10 18:04:19'
+}
+{
+  message: 'Health URL: http://localhost:3001/health',
+  level: 'info',
+  timestamp: '2026-05-10 18:04:19'
+}
